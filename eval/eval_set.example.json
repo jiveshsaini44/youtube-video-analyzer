@@ -1,0 +1,20 @@
+{
+  "_help": "Copy to eval/eval_set.json and replace everything. 'videos' can be public YouTube links (cached after first use) or paths to .srt/.vtt files. Write 20-50 questions and note the mm:ss where each answer is spoken. A question's 'video' must match an entry in 'videos'.",
+  "videos": [
+    "https://www.youtube.com/watch?v=REPLACE_WITH_REAL_ID"
+  ],
+  "questions": [
+    {
+      "question": "Replace with a question whose answer is in the video",
+      "video": "https://www.youtube.com/watch?v=REPLACE_WITH_REAL_ID",
+      "time": "12:34",
+      "tolerance": 30
+    },
+    {
+      "question": "Another question",
+      "video": "https://www.youtube.com/watch?v=REPLACE_WITH_REAL_ID",
+      "time": "1:05:20",
+      "tolerance": 30
+    }
+  ]
+}

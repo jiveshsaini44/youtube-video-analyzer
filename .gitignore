@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+models/
+data/usage.json
+eval/eval_set.json
+eval/results.md
+.DS_Store

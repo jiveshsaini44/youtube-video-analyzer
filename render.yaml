@@ -1,0 +1,15 @@
+# Render Blueprint: free web service. See README ("Deploy on Render") before using.
+services:
+  - type: web
+    name: yt-transcript-search
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt && python scripts/download_models.py
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: GEMINI_API_KEY
+        sync: false        # you type this in the Render dashboard; never commit it
+      - key: GEMINI_DAILY_LIMIT
+        value: "20"

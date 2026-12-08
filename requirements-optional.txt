@@ -1,0 +1,2 @@
+# Optional: transcribe audio/video files that YOU own, locally and for free.
+faster-whisper
